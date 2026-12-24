@@ -37,7 +37,7 @@
     "@astrojs/mdx": "^4.3.13",
     "@astrojs/rss": "^4.0.15",
     "@astrojs/sitemap": "^3.7.0",
-    "@tryghost/content-api": "^1.12.5",
+    "@tryghost/content-api": "^1.12.16",
     "astro": "^5.17.1",
     "sharp": "^0.34.3",
     "simple-icons": "^16.11.0"
